@@ -46,3 +46,7 @@ distro-gentoo:
 install:
 	install -d "$(DESTDIR)$(PREFIX)/share/doc/ix"
 	install -m 644 README.md "$(DESTDIR)$(PREFIX)/share/doc/ix/README.md"
+
+
+.PHONY: db
+db: ; @cat -- README.md
